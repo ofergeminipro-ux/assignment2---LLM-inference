@@ -1,0 +1,11 @@
+langgraph
+langchain-openai
+langfuse
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-exporter-otlp
+prometheus-client
+fastapi
+uvicorn
+langchain
+dotenv

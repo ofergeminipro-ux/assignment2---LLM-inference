@@ -1,0 +1,89 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# pyenv
+.python-version
+
+# virtualenv
+venv/
+ENV/
+env/
+.env/
+.venv/
+venv.bak/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Jupyter
+.ipynb_checkpoints
+
+# Logs
+*.log
+
+# dotenv
+.env
+
+# compiled Cython
+*.c
+
+# Others
+instance/
+.webassets-cache
+
+# Docker
+docker-compose.override.yml
+
+# Secret keys, credentials
+*.pem
+*.key
+
+# Ignore local Python virtual env created by some tools
+.python_env/
+
+# Misc
+*.sqlite3
+*.db
